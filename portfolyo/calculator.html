@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dört temel işlemi hızlıca yapmayı sağlayan, sade arayüzlü bir hesap makinesi."
+    />
+    <title>Hesap Makinesi | Serhat Sevim</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Ana menü">
+        <a class="logo" href="index.html">Serhat Sevim</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu"
+        >
+          Menü
+        </button>
+        <ul id="menu" class="nav-links">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="about.html">Hakkımda</a></li>
+          <li>
+            <a href="projects.html" class="active" aria-current="page"
+              >Projelerim</a
+            >
+          </li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+        <button class="theme-toggle" type="button">Koyu tema</button>
+      </nav>
+    </header>
+    <main class="container">
+      <p><a class="back" href="projects.html">← Projelerime dön</a></p>
+      <h1>Hesap Makinesi</h1>
+      <p>
+        Dört temel işlemi hızlıca yapmayı sağlayan, sade arayüzlü bir hesap
+        makinesi.
+      </p>
+      <div class="box app" id="calculator-app">
+        <output id="screen" class="screen">0</output>
+        <div class="keys">
+          <button type="button" class="key" data-key="C">C</button
+          ><button type="button" class="key" data-key="←">←</button
+          ><button type="button" class="key" data-key="÷">÷</button
+          ><button type="button" class="key" data-key="×">×</button
+          ><button type="button" class="key" data-key="7">7</button
+          ><button type="button" class="key" data-key="8">8</button
+          ><button type="button" class="key" data-key="9">9</button
+          ><button type="button" class="key" data-key="−">−</button
+          ><button type="button" class="key" data-key="4">4</button
+          ><button type="button" class="key" data-key="5">5</button
+          ><button type="button" class="key" data-key="6">6</button
+          ><button type="button" class="key" data-key="+">+</button
+          ><button type="button" class="key" data-key="1">1</button
+          ><button type="button" class="key" data-key="2">2</button
+          ><button type="button" class="key" data-key="3">3</button
+          ><button type="button" class="key equal" data-key="=">=</button
+          ><button type="button" class="key" data-key="0">0</button
+          ><button type="button" class="key" data-key=".">.</button>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>
+        &copy; <span class="year">2026</span> Serhat Sevim. Tüm hakları
+        saklıdır.
+      </p>
+    </footer>
+    <button class="to-top" type="button" aria-label="Sayfanın başına dön">
+      ↑
+    </button>
+    <script src="js/script.js"></script>
+  </body>
+</html>

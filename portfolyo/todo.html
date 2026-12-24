@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Günlük görevleri ve ders ödevlerini takip etmek için hazırlanmış bir web uygulaması."
+    />
+    <title>Yapılacaklar Listesi | Serhat Sevim</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Ana menü">
+        <a class="logo" href="index.html">Serhat Sevim</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu"
+        >
+          Menü
+        </button>
+        <ul id="menu" class="nav-links">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="about.html">Hakkımda</a></li>
+          <li>
+            <a href="projects.html" class="active" aria-current="page"
+              >Projelerim</a
+            >
+          </li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+        <button class="theme-toggle" type="button">Koyu tema</button>
+      </nav>
+    </header>
+    <main class="container">
+      <p><a class="back" href="projects.html">← Projelerime dön</a></p>
+      <h1>Yapılacaklar Listesi</h1>
+      <p>
+        Günlük görevleri ve ders ödevlerini takip etmek için hazırlanmış bir web
+        uygulaması.
+      </p>
+      <div class="box app" id="todo-app">
+        <form id="todo-form" class="row">
+          <label class="sr-only" for="todo-input">Yeni görev</label>
+          <input
+            type="text"
+            id="todo-input"
+            placeholder="Yeni görev yazın"
+            maxlength="80"
+          /><button class="button" type="submit">Ekle</button>
+        </form>
+        <ul id="todo-list" class="items"></ul>
+        <p id="todo-info" role="status"></p>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>
+        &copy; <span class="year">2026</span> Serhat Sevim. Tüm hakları
+        saklıdır.
+      </p>
+    </footer>
+    <button class="to-top" type="button" aria-label="Sayfanın başına dön">
+      ↑
+    </button>
+    <script src="js/script.js"></script>
+  </body>
+</html>

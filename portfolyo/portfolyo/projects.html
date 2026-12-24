@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Proje tanıtımları" />
+    <title>Projelerim | Serhat Sevim</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Ana menü">
+        <a class="logo" href="index.html">Serhat Sevim</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu"
+        >
+          Menü
+        </button>
+        <ul id="menu" class="nav-links">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="about.html">Hakkımda</a></li>
+          <li>
+            <a href="projects.html" class="active" aria-current="page"
+              >Projelerim</a
+            >
+          </li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+        <button class="theme-toggle" type="button">Koyu tema</button>
+      </nav>
+    </header>
+    <main class="container">
+      <h1>Projelerim</h1>
+      <p>Kategori seçerek projeleri filtreleyebilirsiniz.</p>
+      <div class="filters" role="group" aria-label="Proje filtresi">
+        <button
+          type="button"
+          class="filter active"
+          data-filter="all"
+          aria-pressed="true"
+        >
+          Tümü
+        </button>
+        <button
+          type="button"
+          class="filter"
+          data-filter="web"
+          aria-pressed="false"
+        >
+          Web
+        </button>
+        <button
+          type="button"
+          class="filter"
+          data-filter="python"
+          aria-pressed="false"
+        >
+          Python
+        </button>
+      </div>
+      <div class="grid">
+        <article class="card" data-category="web">
+          <div class="card-image">
+            <img
+              src="images/yapilacaklar.svg"
+              alt="Yapılacaklar Listesi görseli"
+              width="600"
+              height="360"
+            />
+          </div>
+          <div class="card-body">
+            <h2>Yapılacaklar Listesi</h2>
+            <p>
+              Görev ekleme, tamamlama ve silme işlemlerinin yapıldığı bir web
+              uygulaması. Görevler tarayıcıda saklanır, böylece sayfa yenilense
+              de kaybolmaz.
+            </p>
+            <p class="tech">
+              <strong>Teknolojiler:</strong> HTML, CSS, JavaScript
+            </p>
+          </div>
+        </article>
+        <article class="card" data-category="web">
+          <div class="card-image">
+            <img
+              src="images/hesap.svg"
+              alt="Hesap Makinesi görseli"
+              width="600"
+              height="360"
+            />
+          </div>
+          <div class="card-body">
+            <h2>Hesap Makinesi</h2>
+            <p>
+              Dört işlemi destekleyen, klavyeyle de kullanılabilen bir hesap
+              makinesi. Sıfıra bölme gibi hatalı durumlarda kullanıcıyı uyarır.
+            </p>
+            <p class="tech">
+              <strong>Teknolojiler:</strong> HTML, CSS, JavaScript
+            </p>
+          </div>
+        </article>
+        <article class="card" data-category="python">
+          <div class="card-image">
+            <img
+              src="images/kutuphane.svg"
+              alt="Kütüphane Takip Sistemi görseli"
+              width="600"
+              height="360"
+            />
+          </div>
+          <div class="card-body">
+            <h2>Kütüphane Takip Sistemi</h2>
+            <p>
+              Kitap ekleme, arama ve ödünç verme işlemlerini yöneten bir konsol
+              uygulaması. Kayıtlar veritabanında tutulur.
+            </p>
+            <p class="tech"><strong>Teknolojiler:</strong> Python, SQLite</p>
+          </div>
+        </article>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>
+        &copy; <span class="year">2026</span> Serhat Sevim. Tüm hakları
+        saklıdır.
+      </p>
+    </footer>
+    <button class="to-top" type="button" aria-label="Sayfanın başına dön">
+      ↑
+    </button>
+    <script src="js/script.js"></script>
+  </body>
+</html>

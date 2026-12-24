@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Serhat Sevim'in üç web projesi" />
+    <title>Projelerim | Serhat Sevim</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Ana menü">
+        <a class="logo" href="index.html">Serhat Sevim</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu"
+        >
+          Menü
+        </button>
+        <ul id="menu" class="nav-links">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="about.html">Hakkımda</a></li>
+          <li>
+            <a href="projects.html" class="active" aria-current="page"
+              >Projelerim</a
+            >
+          </li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+        <button class="theme-toggle" type="button">Koyu tema</button>
+      </nav>
+    </header>
+    <main class="container">
+      <h1>Projelerim</h1>
+      <p>
+        HTML, CSS ve JavaScript ile hazırlanmış üç proje. Her birini sitenin
+        içinde deneyebilirsiniz.
+      </p>
+      <div class="filters" role="group" aria-label="Proje filtresi">
+        <button
+          type="button"
+          class="filter active"
+          data-filter="all"
+          aria-pressed="true"
+        >
+          Tümü
+        </button>
+        <button
+          type="button"
+          class="filter"
+          data-filter="arac"
+          aria-pressed="false"
+        >
+          Araçlar
+        </button>
+        <button
+          type="button"
+          class="filter"
+          data-filter="veri"
+          aria-pressed="false"
+        >
+          Veri yönetimi
+        </button>
+      </div>
+      <div class="grid">
+        <article class="card" data-category="arac">
+          <div class="card-image">
+            <img
+              src="images/todo.png"
+              alt="Yapılacaklar Listesi ekran görüntüsü"
+              width="800"
+              height="500"
+            />
+          </div>
+          <div class="card-body">
+            <h2>Yapılacaklar Listesi</h2>
+            <p>
+              Günlük görevleri ve ders ödevlerini takip etmek için hazırlanmış
+              bir web uygulaması.
+            </p>
+            <h3>Özellikler</h3>
+            <ul class="features">
+              <li>Görev ekleme, tamamlandı olarak işaretleme ve silme</li>
+              <li>Kalan görev sayısını gösterme</li>
+              <li>Görevleri tarayıcıda saklama (localStorage)</li>
+            </ul>
+            <p>
+              <strong>Çalışılan konular:</strong> DOM işlemleri, olay yönetimi
+              ve veriyi saklama
+            </p>
+            <p class="tech">
+              <strong>Teknolojiler:</strong> HTML5, CSS3, JavaScript
+            </p>
+            <a class="button" href="todo.html">Projeyi dene</a>
+          </div>
+        </article>
+        <article class="card" data-category="arac">
+          <div class="card-image">
+            <img
+              src="images/calculator.png"
+              alt="Hesap Makinesi ekran görüntüsü"
+              width="800"
+              height="500"
+            />
+          </div>
+          <div class="card-body">
+            <h2>Hesap Makinesi</h2>
+            <p>
+              Dört temel işlemi hızlıca yapmayı sağlayan, sade arayüzlü bir
+              hesap makinesi.
+            </p>
+            <h3>Özellikler</h3>
+            <ul class="features">
+              <li>Toplama, çıkarma, çarpma ve bölme</li>
+              <li>Ondalıklı sayı desteği</li>
+              <li>Sıfıra bölmede kullanıcıyı uyarma</li>
+            </ul>
+            <p>
+              <strong>Çalışılan konular:</strong> Uygulama durumunu yönetme ve
+              CSS Grid ile tuş takımı tasarımı
+            </p>
+            <p class="tech">
+              <strong>Teknolojiler:</strong> HTML5, CSS3, JavaScript
+            </p>
+            <a class="button" href="calculator.html">Projeyi dene</a>
+          </div>
+        </article>
+        <article class="card" data-category="veri">
+          <div class="card-image">
+            <img
+              src="images/library.png"
+              alt="Kitap Takip Sistemi ekran görüntüsü"
+              width="800"
+              height="500"
+            />
+          </div>
+          <div class="card-body">
+            <h2>Kitap Takip Sistemi</h2>
+            <p>
+              Kişisel kitaplığı düzenlemek ve ödünç verilen kitapları takip
+              etmek için bir uygulama.
+            </p>
+            <h3>Özellikler</h3>
+            <ul class="features">
+              <li>Kitap ve yazar bilgisiyle kayıt ekleme</li>
+              <li>Kitap veya yazar adına göre arama</li>
+              <li>Ödünç verildi / rafta durumunu değiştirme ve silme</li>
+            </ul>
+            <p>
+              <strong>Çalışılan konular:</strong> Nesne dizileriyle çalışma,
+              arama ve filtreleme
+            </p>
+            <p class="tech">
+              <strong>Teknolojiler:</strong> HTML5, CSS3, JavaScript
+            </p>
+            <a class="button" href="library.html">Projeyi dene</a>
+          </div>
+        </article>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>
+        &copy; <span class="year">2026</span> Serhat Sevim. Tüm hakları
+        saklıdır.
+      </p>
+    </footer>
+    <button class="to-top" type="button" aria-label="Sayfanın başına dön">
+      ↑
+    </button>
+    <script src="js/script.js"></script>
+  </body>
+</html>
